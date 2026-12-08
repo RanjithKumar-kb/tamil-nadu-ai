@@ -1,0 +1,8 @@
+{
+  "name": "Tamil Nadu Gazetteer",
+  "description": "AI-powered regional discovery platform for Tamil Nadu's traditional businesses, heritage eateries, local markets, and social media evidence across 25 cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
